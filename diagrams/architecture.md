@@ -1,15 +1,18 @@
-# AWS FinOps Architecture
+# Architecture
 
+```text
 AWS Resources
-      |
-      v
-Resource Tags
-      |
-      v
-Cost Explorer
-      |
-      v
+      │
+      ▼
+Resource Tagging
+      │
+      ▼
+AWS Cost Explorer
+      │
+      ▼
 AWS Budgets
-      |
-      v
-Trusted Advisor
+      │
+      ├──────────► Savings Plans
+      │
+      └──────────► Trusted Advisor
+```
