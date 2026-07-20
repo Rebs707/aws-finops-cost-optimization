@@ -1,18 +1,41 @@
-# AWS FinOps & Cost Optimization
+**AWS FinOps & Cost Optimization**
 
-## Overview
+**Project Overview**
 
-AWS cost optimization using FinOps best practices and cost management services.
+Cloud cost optimization project demonstrating AWS FinOps practices, budgeting, cost monitoring, and resource optimization.
 
-## Technologies
+**Project Goal**
+
+Implement FinOps best practices to monitor, optimize, and manage AWS cloud spending efficiently.
+
+**Architecture**
+
+```text
+AWS Resources
+      │
+      ▼
+Resource Tagging
+      │
+      ▼
+AWS Cost Explorer
+      │
+      ▼
+AWS Budgets
+      │
+      ├──────────► Savings Plans
+      │
+      └──────────► Trusted Advisor
+```
+
+**Technologies**
 
 - AWS Budgets
-- Cost Explorer
+- AWS Cost Explorer
 - Resource Tagging
 - Savings Plans
 - Trusted Advisor
 
-## Features
+**Features**
 
 - Budget management
 - Cost monitoring
@@ -20,16 +43,33 @@ AWS cost optimization using FinOps best practices and cost management services.
 - Cost optimization
 - FinOps best practices
 
-## Project Structure
+**Project Structure**
 
-- budgets/
-- cost-explorer/
-- tagging/
-- savings-plans/
-- trusted-advisor/
-- diagrams/
-- screenshots/
+```text
+budgets/
+cost-explorer/
+tagging/
+savings-plans/
+trusted-advisor/
+diagrams/
+screenshots/
+```
 
-## Status
+**Key Learnings**
 
-Completed
+- AWS FinOps principles
+- Cloud cost optimization
+- Budget planning
+- Resource tagging strategy
+- Cost visibility and governance
+
+**Status**
+
+✅ Completed
+
+**Future Improvements**
+
+- Implement automated cost alerts
+- Add FinOps dashboards
+- Optimize reserved capacity
+- Generate monthly cost reports
